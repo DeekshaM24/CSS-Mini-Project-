@@ -74,6 +74,9 @@ Some features that can be added in the future:
 
 **Dee Visual Bites ✨**
 
+- **GitHub:** Visit My GitHub Profile --> https://github.com/DeekshaM24
+- **LinkedIn:** Connect with Me --> www.linkedin.com/in/deeksha-m-a43351343
+
 ---
 
 ## Visit My Web( I'ts live Now)
